@@ -1,0 +1,8 @@
+{
+    "palette": ["#FF0000", "#FF7F00", "#FFFF00", "#00FF00", "#0000FF", "#4B0082", "#9400D3"],
+    "background_style": "white",
+    "doodle_density": 25,
+    "sticker_density": 10,
+    "font_min_size": 45,
+    "font_max_size": 75
+}

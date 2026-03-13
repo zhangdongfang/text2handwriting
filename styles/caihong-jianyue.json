@@ -1,0 +1,9 @@
+{
+    "name_cn": "彩虹简约",
+    "font_color_gradient": ["#FF6B6B", "#4ECDC4"],
+    "background_style": "white",
+    "doodle_density": 0,
+    "sticker_density": 0,
+    "font_min_size": 50,
+    "font_max_size": 70
+}

@@ -1,0 +1,9 @@
+{
+    "palette": ["#DCDCDC", "#A9A9A9", "#C0C0C0"],
+    "background_style": "solid",
+    "background_color": "#2F2F2F",
+    "doodle_density": 2,
+    "sticker_density": 0,
+    "font_min_size": 40,
+    "font_max_size": 60
+}

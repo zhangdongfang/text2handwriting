@@ -1,0 +1,11 @@
+{
+    "name_cn": "黑白涂鸦",
+    "palette": ["#000000"],
+    "background_style": "noise",
+    "doodle_density": 15,
+    "sticker_density": 2,
+    "font_min_size": 40,
+    "font_max_size": 60,
+    "char_rotation_range": 5,
+    "char_offset_range": 3
+}

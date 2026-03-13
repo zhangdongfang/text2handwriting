@@ -1,0 +1,14 @@
+{
+    "name_cn": "🌑 深空灰",
+    "background_style": "transparent",
+    "font_color_gradient": ["#F5F5F7", "#D2D2D7"],
+    "font_min_size": 45,
+    "font_max_size": 65,
+    "line_spacing": 1.6,
+    "char_rotation_range": 1,
+    "char_offset_range": 1,
+    "char_scale_variance": 0.02,
+    "char_spacing_variance": 1,
+    "shadow_color": "rgba(255,255,255,0.05)",
+    "shadow_offset": [1, 1]
+}

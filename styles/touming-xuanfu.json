@@ -1,0 +1,11 @@
+{
+    "name_cn": "透明悬浮",
+    "font_color_gradient": ["#FFFFFF", "#DDDDDD"],
+    "background_style": "transparent",
+    "doodle_density": 0,
+    "sticker_density": 0,
+    "font_min_size": 60,
+    "font_max_size": 80,
+    "shadow_color": "rgba(0,0,0,0.5)",
+    "shadow_offset": [5, 5]
+}

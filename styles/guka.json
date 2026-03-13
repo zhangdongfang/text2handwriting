@@ -1,0 +1,12 @@
+{
+    "palette": ["#FFADAD", "#FFD6A5", "#FDFFB6", "#CAFFBF", "#9BF6FF", "#A0C4FF", "#BDB2FF"],
+    "background_style": "solid",
+    "background_color": "#EAEAEA",
+    "doodle_density": 20,
+    "sticker_density": 12,
+    "font_min_size": 40,
+    "font_max_size": 70,
+    "outline_color": "#FFFFFF",
+    "outline_width": 3,
+    "text_render_style": "char_gradient"
+}

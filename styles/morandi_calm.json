@@ -1,0 +1,13 @@
+{
+    "name_cn": "🏺 莫兰迪·静谧",
+    "background_style": "transparent",
+    "font_color_gradient": ["#9A9EAB", "#D6D1CA"],
+    "gradient_mode": "global",
+    "font_min_size": 40,
+    "font_max_size": 60,
+    "line_spacing": 1.8,
+    "char_rotation_range": 1,
+    "char_offset_range": 1,
+    "char_scale_variance": 0.02,
+    "char_spacing_variance": 1
+}

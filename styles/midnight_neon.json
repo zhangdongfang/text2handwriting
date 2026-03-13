@@ -1,0 +1,14 @@
+{
+    "name_cn": "🌌 午夜霓虹",
+    "background_style": "transparent",
+    "font_color_gradient": ["#0A84FF", "#5E5CE6"],
+    "font_min_size": 55,
+    "font_max_size": 75,
+    "line_spacing": 1.4,
+    "char_rotation_range": 3,
+    "char_offset_range": 2,
+    "char_scale_variance": 0.05,
+    "char_spacing_variance": 2,
+    "shadow_color": "rgba(10,132,255,0.3)",
+    "shadow_offset": [4, 4]
+}

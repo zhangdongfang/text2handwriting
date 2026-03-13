@@ -1,0 +1,8 @@
+{
+    "palette": ["#00BFFF", "#20B2AA", "#4682B4", "#AFEEEE"],
+    "background_style": "gradient",
+    "doodle_density": 20,
+    "sticker_density": 7,
+    "font_min_size": 45,
+    "font_max_size": 70
+}

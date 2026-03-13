@@ -1,0 +1,14 @@
+{
+    "name_cn": "🌹 玫瑰金",
+    "background_style": "transparent",
+    "font_color_gradient": ["#FFD3DE", "#FF9F0A"],
+    "font_min_size": 48,
+    "font_max_size": 68,
+    "line_spacing": 1.6,
+    "char_rotation_range": 1,
+    "char_offset_range": 1,
+    "char_scale_variance": 0.02,
+    "char_spacing_variance": 1,
+    "shadow_color": "rgba(255,159,10,0.1)",
+    "shadow_offset": [2, 2]
+}
